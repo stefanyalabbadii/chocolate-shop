@@ -1,0 +1,23 @@
+.chocolate-card {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+    display: inline-block;
+    text-align: center;
+}
+
+#chocolates {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.chocolate-image {
+    max-width: 100px;
+    max-height: 100px;
+}
+
+.hidden {
+    display: none;
+}
